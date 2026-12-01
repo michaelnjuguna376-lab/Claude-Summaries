@@ -2,6 +2,9 @@
 
 Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 
+## bagsavvy-website ([current](topics/bagsavvy-website/CURRENT.md))
+- 2026-12-01: [Unbranded relaunch live; branded-stock listing declined](topics/bagsavvy-website/2026-12-01-rebrand-and-branded-listing-request.md). 9 logo-free bags at KES 2,200/1,500.
+
 ## claude-setup ([current](topics/claude-setup/CURRENT.md))
 - 2026-11-25: [Handoff system set up](topics/claude-setup/2026-11-25-handoff-system.md). Mirrored to GitHub: michaelnjuguna376-lab/Claude-Summaries.
 
