@@ -6,8 +6,10 @@ _Last updated: 2026-12-01_
 - **Local:** `c:\Users\User\OneDrive\Documentos\Redcrest - org website`. Source is `redcrest-src/` (pages, assets, htaccess.txt). Build with `tools/build-redcrest.ps1`, which writes `redcrest-site/`. Contacts and the domain are set only in its `$Config`.
 - **Deploy:** `bash tools/deploy-redcrest.sh` to ssh alias `bagsavvy` (Hostinger account u706803934). The document root is `domains/jocateorg.com/public_html/redcrest` (inside Jocate's folder). Its `.htaccess` redirects jocateorg.com/redcrest/ to the subdomain and keeps Jocate's rewrite rules from applying.
 - **Contacts:** redcrestwillows@gmail.com (confirmed by the user). Phones are Jocate primary and secondary; WhatsApp goes to the secondary.
+- **Logo:** R roundel only (from the PDF). The Gmail avatar is the Magento (Adobe) trademark: not used. Profile-picture file: `redcrest-profile-picture.png`.
 - **URLs:** clean (/biofuels, /partner...); .html returns 301 via htaccess.txt. Links are root-relative, so file:// preview no longer works.
 
 ## Open items
+- [ ] User: swap the Gmail profile picture for redcrest-profile-picture.png.
 - [ ] Optional: Search Console for the subdomain.
 - [ ] Own photos; privacy and terms review; possibly an own domain.
