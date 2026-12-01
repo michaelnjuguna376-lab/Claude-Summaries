@@ -19,5 +19,8 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 ## mak-0 ([current](topics/mak-0/CURRENT.md))
 - 2026-11-25: [Mak-0 built, first scan, fixes applied, admin view](topics/mak-0/2026-11-25-mak0-build-and-first-scan.md). Local security + legal bot; scans Mon/Thu; 0 fail.
 
+## redcrest-website ([current](topics/redcrest-website/CURRENT.md))
+- 2026-12-01: [Site built from company profile PDF](topics/redcrest-website/2026-12-01-site-build.md). 7 pages in redcrest-site/, not deployed; domain and email are placeholders.
+
 ## general ([current](topics/general/CURRENT.md))
 - (none)
