@@ -26,3 +26,8 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 - [ ] User: flush the CDN in hPanel after each deploy.
 - [ ] Branded stock: verified-listing template is LIVE (2026-12-01). A bag with a brand stays hidden until Brand + Authenticated by + Certificate number are set. Waiting on the user's certificates, photos and prices.
 - [ ] The croc top-handle bags (IMG_3690–3734) are listable only if the H charms and tag are removed. The user hasn't chosen this.
+
+## 2026-12-01 later
+- Delivery: Nairobi KSh 250 (added at checkout); rest of Kenya quoted; free collection.
+- Plugins added by the user (eCommerce, AIOSEO, Site Kit, WPForms, affiliate). The theme overrides their /product/ rewrite and the sitemap loop. AIOSEO duplicates the canonical and og tags (open).
+- The guard also detects brand names in the title or model. Bag 113 "Prada" is hidden until certified.
