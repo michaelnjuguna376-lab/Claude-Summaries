@@ -24,5 +24,5 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 ## Open items
 - [ ] User: real quantities per colour; delivery fee policy (site currently says "confirmed with your order").
 - [ ] User: flush the CDN in hPanel after each deploy.
-- [ ] Branded stock: listable only per bag with a third-party certificate (LegitGrails ~$15–50, Real Authentication ~$30). User to submit 1–2 samples first; Claude adds a verified-listing flow once certificates exist.
+- [ ] Branded stock: verified-listing template is LIVE (2026-12-01). A bag with a brand stays hidden until Brand + Authenticated by + Certificate number are set. Waiting on the user's certificates, photos and prices.
 - [ ] The croc top-handle bags (IMG_3690–3734) are listable only if the H charms and tag are removed. The user hasn't chosen this.
