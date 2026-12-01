@@ -51,4 +51,4 @@ Let a branded bag be listed only with a third-party authentication certificate f
   - removed the FAQ item "Are these designer bags?";
   - Terms "About us" is now one sentence.
   - Deployed (backup 20261201-195613).
-- The affiliation statement now appears only on /privacy. /about still says "fashion pieces, not designer goods" (not changed).
+- The affiliation and "not designer" wording now appears ONLY on /privacy. /about now reads "...what you see is what arrives, and we keep our prices fair." Deployed (backup 20261201-195836).
