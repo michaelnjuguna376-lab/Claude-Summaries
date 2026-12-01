@@ -39,3 +39,11 @@ Let a branded bag be listed only with a third-party authentication certificate f
 ## Open items / next steps
 - [ ] User: get certificates (PurseForum free opinion first, then LegitGrails or Real Authentication), and send each certificate, its own photos and the KES price per bag.
 - [ ] Claude: add each certified bag from the template once its certificate is provided.
+
+## Update (later 2026-12-01): footer disclaimer
+- At the user's request, the footer disclaimer (site.json `disclaimer`) is now just "Bagsavvy is an independent Nairobi retailer of fashion handbags."
+- The full "not designer goods / not affiliated with any fashion house" sentence moved to the top of /privacy.
+- Removed the stale "sell a bag to us" lines from /privacy.
+- Deployed (backup 20261201-195014) and verified live.
+- The FAQ ("Are these designer bags?") and Terms still carry similar wording; the user only asked about the footer.
+- PurseForum thread https://forum.purseblog.com/threads/prada.1084623/ returns 403 to automated fetch. Waiting on the user to paste the replies.
