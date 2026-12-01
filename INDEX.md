@@ -23,6 +23,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-11-25: [Mak-0 built, first scan, fixes applied, admin view](topics/mak-0/2026-11-25-mak0-build-and-first-scan.md). Local security + legal bot; scans Mon/Thu; 0 fail.
 
 ## redcrest-website ([current](topics/redcrest-website/CURRENT.md))
+- 2026-12-01: [Contacts applied, site staged on Hostinger](topics/redcrest-website/2026-12-01-contacts-and-staging.md). Waiting for the user to create the redcrest subdomain in hPanel.
 - 2026-12-01: [Site built from company profile PDF](topics/redcrest-website/2026-12-01-site-build.md). 7 pages in redcrest-site/, not deployed; domain and email are placeholders.
 
 ## general ([current](topics/general/CURRENT.md))
