@@ -45,3 +45,14 @@ On 2026-12-01 the user asked for:
 - Live: https://bagsavvyshop.jocateorg.com/shop
 - README.md in the project; memory file bagsavvy-project-decisions.md
 - DB backups: ~/bagsavvy-backups/ on the server (latest 20261116-223106)
+
+## Update (later 2026-12-01): authentication route
+- User says the branded stock is real and asked Claude to authenticate and publish it. Claude can't submit to authentication services or authenticate bags itself, and won't publish branded items without third-party certificates.
+- Researched options:
+  - No reliable free certificate service exists.
+  - eBay Authenticity Guarantee covers eBay purchases only.
+  - LegitGrails costs about $15–50 per bag with a certificate.
+  - Real Authentication starts at about $30.
+  - Entrupy is token-based.
+  - PurseForum "Authenticate This" threads are a free community opinion with no certificate.
+- Plan given: certify 1–2 sample bags first; listing goes ahead only per certified bag, with the certificate number shown.
