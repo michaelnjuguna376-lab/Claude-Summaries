@@ -25,4 +25,4 @@ _Last updated: 2026-11-25_
 - [ ] Optional: re-add the Search Console Domain TXT record.
 
 ## 2026-12-08
-- Footer "All rights reserved" added locally to all pages, **NOT yet deployed**. Copyright declaration (self-declared, unsigned) in legal/. SSL valid to 13 Feb 2027.
+- Footer "All rights reserved" added locally to all pages, deployed and checked live. Copyright declaration (self-declared, unsigned) in legal/. SSL valid to 13 Feb 2027.

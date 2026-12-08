@@ -15,4 +15,4 @@ _Last updated: 2026-12-01_
 - [ ] Own photos; privacy and terms review; possibly an own domain.
 
 ## 2026-12-08
-- Footer "All rights reserved" added in the build script and redcrest-site/, **NOT yet deployed** (run tools/deploy-redcrest.sh). Copyright declaration in legal/. SSL valid to 1 Mar 2027.
+- Footer "All rights reserved" added in the build script and redcrest-site/, deployed and checked live.sh). Copyright declaration in legal/. SSL valid to 1 Mar 2027.

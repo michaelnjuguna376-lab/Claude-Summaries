@@ -12,7 +12,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-11-25: [Handoff system set up](topics/claude-setup/2026-11-25-handoff-system.md). Mirrored to GitHub: michaelnjuguna376-lab/Claude-Summaries.
 
 ## jocate-website ([current](topics/jocate-website/CURRENT.md))
-- 2026-12-08: [All-rights-reserved notice and copyright declaration](topics/jocate-website/2026-12-08-copyright-notice-and-declaration.md). Self-declared, unsigned; KECOBO steps included. Footer change not yet deployed.
+- 2026-12-08: [All-rights-reserved notice and copyright declaration](topics/jocate-website/2026-12-08-copyright-notice-and-declaration.md). Self-declared, unsigned; KECOBO steps included. Footer notice live.
 - 2026-11-25: [Terms page and satellite image credit](topics/jocate-website/2026-11-25-terms-and-credit.md). All Mak-0 legal checks pass except the user attestations.
 - 2026-11-25: [Privacy policy page published](topics/jocate-website/2026-11-25-privacy-policy.md). Mak-0 privacy check now passes.
 - 2026-11-25: [Full site build summary](topics/jocate-website/2026-11-25-site-summary.md). Security headers and WordPress lockdown applied (JOCATE-HARDENING).
@@ -27,7 +27,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-11-25: [Mak-0 built, first scan, fixes applied, admin view](topics/mak-0/2026-11-25-mak0-build-and-first-scan.md). Local security + legal bot; scans Mon/Thu; 0 fail.
 
 ## redcrest-website ([current](topics/redcrest-website/CURRENT.md))
-- 2026-12-08: [All-rights-reserved notice and copyright declaration](topics/redcrest-website/2026-12-08-copyright-notice-and-declaration.md). Self-declared, unsigned; KECOBO steps included. Footer change not yet deployed.
+- 2026-12-08: [All-rights-reserved notice and copyright declaration](topics/redcrest-website/2026-12-08-copyright-notice-and-declaration.md). Self-declared, unsigned; KECOBO steps included. Footer notice live.
 - 2026-12-01: [Logo: R roundel only](topics/redcrest-website/2026-12-01-logo-decision.md). Gmail-avatar M is the Magento trademark; profile-picture PNG made.
 - 2026-12-01: [Email fixed, clean page URLs live](topics/redcrest-website/2026-12-01-email-and-clean-urls.md). redcrestwillows@gmail.com; /biofuels-style addresses, .html returns 301.
 - 2026-12-01: [Live at redcrest.jocateorg.com](topics/redcrest-website/2026-12-01-live.md). All pages 200 over HTTPS; open: confirm redcrest@gmail.com.
