@@ -25,4 +25,4 @@ The user asked for an "All rights reserved" notice on every website, plus the ce
 
 ## Open items / next steps
 - [ ] User: sign and date page 1; optionally register with KECOBO (copyright) and KIPI (name/logo trade mark).
-- [ ] User: confirm the legal owner name. "Bagsavvy" is used; if the business is registered under another name or is a sole proprietor, change it before signing.
+- [x] Owner name "Bagsavvy" confirmed by the user (2026-12-08). No regeneration needed.

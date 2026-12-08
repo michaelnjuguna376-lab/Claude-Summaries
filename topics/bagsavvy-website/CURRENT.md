@@ -33,4 +33,4 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 - The guard also detects brand names in the title or model. Bag 113 "Prada" is hidden until certified.
 
 ## 2026-12-08
-- Footer already had "All rights reserved". Copyright declaration (self-declared, unsigned) in legal/. Owner name "Bagsavvy" needs confirming. SSL valid to 14 Feb 2027.
+- Footer already had "All rights reserved". Copyright declaration (self-declared, unsigned) in legal/. Owner name "Bagsavvy" confirmed by the user. SSL valid to 14 Feb 2027.
