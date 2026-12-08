@@ -23,3 +23,6 @@ _Last updated: 2026-11-25_
 - [x] Security headers and blocks on the unused WordPress endpoints: applied 2026-11-25 (.htaccess block JOCATE-HARDENING; backup .htaccess.bak-hardening).
 - [ ] User-supplied: photos, client permissions or quotes, registration details, Google Business Profile, product specifications.
 - [ ] Optional: re-add the Search Console Domain TXT record.
+
+## 2026-12-08
+- Footer "All rights reserved" added locally to all pages, **NOT yet deployed**. Copyright declaration (self-declared, unsigned) in legal/. SSL valid to 13 Feb 2027.

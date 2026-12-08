@@ -31,3 +31,6 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 - Delivery: Nairobi KSh 250 (added at checkout); rest of Kenya quoted; free collection.
 - Plugins added by the user (eCommerce, AIOSEO, Site Kit, WPForms, affiliate). The theme overrides their /product/ rewrite and the sitemap loop. AIOSEO duplicates the canonical and og tags (open).
 - The guard also detects brand names in the title or model. Bag 113 "Prada" is hidden until certified.
+
+## 2026-12-08
+- Footer already had "All rights reserved". Copyright declaration (self-declared, unsigned) in legal/. Owner name "Bagsavvy" needs confirming. SSL valid to 14 Feb 2027.
