@@ -51,3 +51,12 @@ Edit the dashcam footage in D:\MOVE using the best edits and transitions availab
 ## Pointers
 - `C:\Users\User\Videos\MOVE_Edit\INSTRUCTIONS.md`, `pipeline\`, `scripts\MOVE_Build_Project.lua`, `routes.csv`
 - `C:\Users\User\claude-plugins\plugins\dashcam-kit\`
+
+## Update, later on 9 Dec: Google Timeline routes
+- The user provided an Android Timeline export (raw signals only, with no place names). It was parsed locally, and positions went to `MOVE_Edit\work\timeline_positions.tsv`. It stays on this PC and is not in this repo.
+- **Clock offset:** measured as 360 min (the best match of phone movement to drive intervals) and set in `config.sh`. `routes.csv` was regenerated with the corrected times.
+- **Names:** with the user's consent, 16 distinct endpoints, rounded to about 100 m, were looked up via OpenStreetMap Nominatim; nothing else was sent.
+  - Departures and arrivals are pre-filled through `work\route_seed.tsv`, with confidence in the new `routes.csv` `note` column. The user chose to fill "likely" guesses too.
+  - About 10 drives (1, 7 and 8 Dec) have no phone data and still need names.
+- **Fixed bug:** `generate.sh` never read `routes.csv` (a process-substitution filename didn't match the awk FILENAME test). It now uses `work\routes_clean.csv`.
+- **Overlays:** a missing town now falls back to that end's local time.
