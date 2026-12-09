@@ -10,7 +10,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-12-01: [Unbranded relaunch live; branded-stock listing declined](topics/bagsavvy-website/2026-12-01-rebrand-and-branded-listing-request.md). 9 logo-free bags at KES 2,200/1,500.
 
 ## claude-setup ([current](topics/claude-setup/CURRENT.md))
-- 2026-12-09: [Workflow plugins and hooks: handoff-kit and site-ops](topics/claude-setup/2026-12-09-workflow-plugins-and-hooks.md). handoff-kit and site-ops installed; old settings.json hooks replaced; site-health found the hPanel crons still not firing.
+- 2026-12-09: [Workflow plugins and hooks: handoff-kit and site-ops](topics/claude-setup/2026-12-09-workflow-plugins-and-hooks.md). handoff-kit and site-ops installed; INSTRUCTIONS.md written for every topic and auto-loaded; hPanel crons still not firing.
 - 2026-11-25: [Handoff system set up](topics/claude-setup/2026-11-25-handoff-system.md). Mirrored to GitHub: michaelnjuguna376-lab/Claude-Summaries.
 
 ## jocate-website ([current](topics/jocate-website/CURRENT.md))

@@ -45,6 +45,15 @@ Build Claude Code plugins and hooks from the workflows the handoffs record: hand
 - Two dispatcher scripts per plugin per event, to keep PowerShell start-up cost down.
 - Overdue means a date after "due/on/by/after/before/until/from"; plain "(2026-12-01)" mentions do not count.
 
+## Later the same day: topic instructions
+- Wrote a standing `INSTRUCTIONS.md` in every topic folder (bagsavvy-website, jocate-website, jocate-data-agent, potential-partners, mak-0, redcrest-website, claude-setup, general). Each covers how to start, the rules and boundaries, exact build/deploy/run commands, verification, and the handoff. Commands were taken from the project READMEs and scripts.
+- handoff-kit changes:
+  - The topic hook now injects INSTRUCTIONS.md before CURRENT.md (tested: the Redcrest prompt loads both, about 3.6k chars).
+  - `/handoff-kit:resume` reads INSTRUCTIONS.md first.
+  - `new-topic.ps1` creates an INSTRUCTIONS.md skeleton.
+- Deploy detection in both plugins now matches only commands that *run* scp/rsync/deploy scripts, not ones that grep or read them. The false positive was seen live in this session; re-tested with 6 cases.
+- SSL answer for the user: all three certificates are Let's Encrypt (90-day), issued via Hostinger's free SSL and auto-renewed by Hostinger. Site-health warns under 30 days and fails under 14.
+
 ## Open items / next steps
 - [ ] User: restart VS Code or start a new session so the plugin hooks load; confirm the "Loading handoff index" status appears once (not twice).
 - [ ] Optional: put `C:\Users\User\claude-plugins` under git with a private GitHub remote.

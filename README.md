@@ -10,6 +10,7 @@ claude-handoffs/
 ├── _template.md              ← copy this for a new handoff
 ├── daily/YYYY-MM-DD.md       ← that day's log: one line per handoff written that day
 ├── topics/<topic>/
+│   ├── INSTRUCTIONS.md       ← standing how-to: commands, rules, boundaries, checks (changes rarely)
 │   ├── CURRENT.md            ← living state of the topic: what is true right now, open items
 │   └── YYYY-MM-DD-<slug>.md  ← one handoff per work output
 └── scripts/                  ← original hook scripts, superseded on 2026-12-09 by the handoff-kit plugin

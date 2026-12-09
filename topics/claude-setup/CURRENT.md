@@ -11,6 +11,7 @@ _Last updated: 2026-12-09_
     - the handoff reminder at Stop
     - git sync with a secret scan
   - `scripts/session-start.ps1` and `scripts/sync.ps1` in this repo are kept but no longer wired in.
+  - Every topic has an `INSTRUCTIONS.md` (standing how-to, added 2026-12-09). It is injected together with CURRENT.md when the topic is named.
 - **Plugins** (since 2026-12-09): local marketplace `local-workflows` at `C:\Users\User\claude-plugins` (no git yet), installed at user scope and read from that folder:
   - `handoff-kit`: `/handoff-kit:handoff`, `:resume`, `:open-items`, `:new-topic`. Topic keywords and the email allowlist are in `config/topics.json`.
   - `site-ops`: BagSavvy brand guard, PS 5.1 BOM fix, Jocate `$ver` reminder, post-deploy checklist. Commands: `/site-ops:deploy`, `/site-ops:site-health`. Sites are in `config/sites.json`.
