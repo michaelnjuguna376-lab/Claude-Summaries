@@ -3,6 +3,7 @@
 Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 
 ## bagsavvy-website ([current](topics/bagsavvy-website/CURRENT.md))
+- 2026-12-10: [Receipt rejected as proof; logo-free stock re-check](topics/bagsavvy-website/2026-12-10-receipt-and-logo-free-stock-review.md). Only new logo-free design: doodle canvas tote (print shows "cocacola"); awaiting user.
 - 2026-12-09: [Non-affiliation line added to footer](topics/bagsavvy-website/2026-12-09-non-affiliation-footer.md). footer.php only deployed; live, 0 check failures.
 - 2026-12-08: [All-rights-reserved notice and copyright declaration](topics/bagsavvy-website/2026-12-08-copyright-notice-and-declaration.md). Self-declared, unsigned; KECOBO steps included.
 - 2026-12-01: [Nairobi delivery KSh 250; plugin conflict fixed](topics/bagsavvy-website/2026-12-01-delivery-fee-and-plugin-conflict.md). Hostinger eCommerce plugin had 404'd all bags; uncertified 'Prada' bag kept hidden.

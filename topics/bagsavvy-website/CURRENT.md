@@ -37,3 +37,7 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 
 ## 2026-12-09
 - Footer copyright line now adds: "Bagsavvy is not affiliated with any designer bag manufacturer; specifications are published for resale only." Live. Only footer.php was deployed (backup in ~/bagsavvy-backups/20261209-190100-footer).
+
+## 2026-12-10
+- A Hong Kong receipt and customs-permit set was rejected as proof of purchase (replica receipt pack). No certificates made from it.
+- Drive stock re-sampled (about 30 of 178 photos). The only new logo-free design is a canvas doodle tote, pink and black (IMG_4146–4151). Its print includes the "cocacola" wordmark; waiting on the user's decision.
