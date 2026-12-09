@@ -29,6 +29,7 @@ Hooks and the `/handoff-kit:handoff`, `:resume`, `:open-items` and `:new-topic` 
 | `potential-partners` | Prospect research agent, prospects.json, reports, WhatsApp/email digests |
 | `claude-setup` | Claude Code settings, hooks, skills, agents, this handoff system |
 | `general` | Anything that fits nowhere else |
+| `dashcam-edit` | MOVE dashcam SD-card pipeline: hyperlapse drives, route overlays, DaVinci Resolve day timelines |
 
 Make a new topic folder (with a `CURRENT.md`) when a new project or stream of work starts.
 
