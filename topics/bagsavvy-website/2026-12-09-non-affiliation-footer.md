@@ -22,4 +22,4 @@ The user wanted a footer line like the Wheelz site's: "not affiliated with any v
 - This is a footer disclaimer only. The listing boundary is unchanged: branded stock still needs a certificate, and the line does not make logo-bearing stock listable.
 
 ## Open items / next steps
-- [ ] User: flush the CDN in hPanel.
+- [x] User flushed the CDN; after the flush 6 pages returned 200 with the line (CDN status BYPASS).
