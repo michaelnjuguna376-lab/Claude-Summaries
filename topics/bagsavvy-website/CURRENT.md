@@ -1,6 +1,6 @@
 # bagsavvy-website: current state
 
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-09_
 
 - **Live site:** https://bagsavvyshop.jocateorg.com, a custom WordPress theme `wp-theme/bagsavvy` on Hostinger (subdomain of the jocateorg.com account).
 - **Local project:** `c:\Users\User\OneDrive\Documentos\BagSavvy Website` (no git repo).
@@ -34,3 +34,6 @@ Claude will not list, describe, price or photo-edit logo-bearing or brand-imitat
 
 ## 2026-12-08
 - Footer already had "All rights reserved". Copyright declaration (self-declared, unsigned) in legal/. Owner name "Bagsavvy" confirmed by the user. SSL valid to 14 Feb 2027.
+
+## 2026-12-09
+- Footer copyright line now adds: "Bagsavvy is not affiliated with any designer bag manufacturer; specifications are published for resale only." Live. Only footer.php was deployed (backup in ~/bagsavvy-backups/20261209-190100-footer).

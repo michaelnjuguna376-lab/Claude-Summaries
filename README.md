@@ -12,10 +12,12 @@ claude-handoffs/
 ├── topics/<topic>/
 │   ├── CURRENT.md            ← living state of the topic: what is true right now, open items
 │   └── YYYY-MM-DD-<slug>.md  ← one handoff per work output
-└── scripts/
-    ├── session-start.ps1     ← SessionStart hook: feeds INDEX.md to Claude
-    └── sync.ps1              ← Stop hook: git commit + push (only when git and a remote exist)
+└── scripts/                  ← original hook scripts, superseded on 2026-12-09 by the handoff-kit plugin
+    ├── session-start.ps1        (C:\Users\User\claude-plugins\plugins\handoff-kit; see its README)
+    └── sync.ps1
 ```
+
+Hooks and the `/handoff-kit:handoff`, `:resume`, `:open-items` and `:new-topic` commands come from the **handoff-kit** plugin in `C:\Users\User\claude-plugins`. It also refuses to write or push secrets and phone numbers.
 
 ## Topics
 

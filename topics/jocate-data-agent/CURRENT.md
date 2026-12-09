@@ -15,6 +15,6 @@ _Last updated: 2026-11-25_
 - **Personal data:** stays on the server. Mak-0 counts submissions older than 24 months each week (retention check).
 
 ## Open items
-- [ ] **hPanel crons have never fired** (found 2026-11-20). The user updated them on 2026-11-21; confirm after the next Monday 03:00 UTC and Friday 07:00 UTC runs by checking for "start" lines in `~/jocate-private/logs/weekly.log` and `prospects.log`.
+- [ ] **hPanel crons have never fired** (found 2026-11-20). The user updated them on 2026-11-21; confirm after the next Monday 03:00 UTC and Friday 07:00 UTC runs by checking for "start" lines in `~/jocate-private/logs/weekly.log` and `prospects.log`. **Checked on 2026-12-09 (read-only): still not firing.** The last weekly.log entry is 2026-11-15 and the last prospects.log entry is 2026-11-20 (both manual runs). `cron-test.log` does not exist, so the test cron never ran either. The user needs to look at the hPanel cron setup. Re-check with `/site-ops:site-health crons`.
 - [ ] A test cron script exists at `~/jocate-private/cron-test.sh`, writing to `logs/cron-test.log`. Delete it once cron is proven to work.
 - [ ] The admin password should be changed by the user (`php ~/jocate-agent/server/bin/setup.php --password ...`).
