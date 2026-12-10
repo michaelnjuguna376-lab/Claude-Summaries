@@ -41,3 +41,8 @@ Make the Resolve build script actually run (the first run produced no log), and 
 - [ ] User re-runs Workspace > Scripts > MOVE_Build_Project and sends the log or Console text plus a timeline screenshot.
 - [ ] Name the 21 drives without towns in routes.csv.
 - [ ] Copyright: commercial songs will be claimed or muted if uploaded to social platforms (the user has been told).
+
+## Update: second Resolve run crashed
+- The run made the project and imported the 28 Nov clips, then crashed: `MOVE_Build_Project.lua:141: attempt to index local 'c' (a number value)` (found in ResolveDebug.txt). The table ImportMedia returns in Resolve 21 holds plain numbers as well as MediaPoolItems.
+- Fix: `objs()` keeps only userdata or table values and is used for every API list (clips, overlays, music, timeline items, count). `say()` now rewrites `last_build_log.txt` after every line, so a crash still leaves the log. The launcher was rebuilt and parses.
+- Three incomplete projects exist from the failed runs: "MOVE Dashcam 28 Nov - 8 Dec 2026", "(2)" and "(3)". The user was asked to delete them before re-running.
