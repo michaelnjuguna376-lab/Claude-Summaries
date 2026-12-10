@@ -16,6 +16,7 @@ MOVE dashcam SD-card pipeline: hyperlapse drives, route overlays and DaVinci Res
 
 ## Open items
 - [x] First card processed (10 Dec 10:27): 43 hyperlapse clips (15 GB), 38 route overlays (13 GB), 9 day timelines. All lengths and files verified.
-- [ ] User: run Workspace > Scripts > MOVE_Build_Project in Resolve, then check `scripts\last_build_log.txt`. The FCPXML import, CDL, TILT sign and alpha-mode settings have not yet been checked in Resolve.
+- [ ] User: re-run Workspace > Scripts > MOVE_Build_Project (the first run failed: no dofile in Resolve menu scripts; fixed with a self-contained launcher). Check the log, track 2 transparency, TILT, dissolves and music on A1.
 - [ ] User: name the drives the phone did not track (1, 7, 8 Dec and parts of 4 Dec) in `routes.csv`, and check the "likely" ones (see the note column). Other drives were pre-filled from Google Timeline.
 - [ ] Optional: back up the SD card's originals before the camera records over them.
+- Music: 25 songs → one crossfaded, loudness-matched soundtrack per day (`pipeline/music.sh` → `music_beds/`), placed on A1 by the Resolve script.

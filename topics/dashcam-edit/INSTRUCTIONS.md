@@ -65,3 +65,18 @@ The free Resolve does not allow outside control, which is why step 4 is a menu c
 
 ## Sleep and long runs
 A full card takes several hours. While the pipeline runs, `pipeline\keep_awake.ps1` keeps Windows from sleeping. It stops as soon as the run finishes, because the lock folder `work\.lock` is removed. The screen can still turn off. Closing the lid may still sleep the laptop, depending on your power settings.
+
+## Music
+Songs in `hyperlapse\New folder` (set `MUSIC_DIR` in `pipeline\config.sh` to change the folder) become one soundtrack per day:
+- Shuffled in a fixed order, with 3 s crossfades.
+- Levelled to -16 LUFS.
+- Cut to the day's exact length, with a fade at the start and end.
+
+Songs continue from one day to the next. A song repeats only after every song has played once.
+
+The soundtracks are built into `music_beds\` and go on audio track A1 when the Resolve script runs. To change the music, add or remove songs and run `pipeline\refresh_overlays.cmd`; only the days that change are rebuilt. To change the order, change `MUSIC_SEED`.
+
+Commercial songs are fine for personal viewing. On YouTube, Instagram or TikTok they are usually detected, then muted or claimed.
+
+## Resolve script menu
+Resolve's script menu doesn't provide `dofile`. So `pipeline\make_launcher.sh` builds one self-contained script with the drive data pasted in, and saves it to Resolve's Scripts\Utility folder. The pipeline runs it after every update. If the script fails, Workspace > Console shows the error.

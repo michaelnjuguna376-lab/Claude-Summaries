@@ -68,3 +68,10 @@ Edit the dashcam footage in D:\MOVE using the best edits and transitions availab
 - **status.json:** it had invalid JSON (backslashes in the log path), so the SessionStart hook skipped it. Now written with `cygpath -m`; hook output tested.
 - **Verified:** every overlay's frame count equals its timeline `len`; `move_data.lua` loads in Resolve's Lua (9 days, 38 drives); all FCPXML parse as XML; the composited 5 Dec frame shows the title and lap label correctly.
 - **Still unverified:** the import inside Resolve. Waiting for the user to run the script.
+
+## Update 10 Dec (afternoon): Resolve launcher fix, music
+- **First Resolve run did nothing.** Resolve's Logs\ResolveDebug.txt showed `attempt to call global 'dofile' (a nil value)`: menu scripts have no dofile. Fixed by having `pipeline/make_launcher.sh` paste `move_data.lua` into one self-contained `Scripts/Utility/MOVE_Build_Project.lua` (verified with fuscript loadfile). `io` is now optional in the builder (if it is missing the log goes to the Console).
+- **Music:** the user added 25 commercial songs (m4a) to `hyperlapse\New folder`. `pipeline/music.sh` builds `music_beds/YYYYMMDD.wav`: seeded shuffle, 3 s acrossfade, loudnorm -16 LUFS / -1.5 TP, cut to the day's exact frames/30, fades. Measured: 9 soundtracks with exact lengths, 5 Dec at -15.6 LUFS integrated, -1.5 dBFS peak. The builder puts them on A1. Takes about 7 min.
+- Gotcha: MSYS does not convert `/c/...` paths that contain `[ ]` for native exes. Use `cygpath -m`.
+- run_pipeline (both modes) now runs music.sh and make_launcher.sh after the overlays.
+- **Waiting on the user:** re-run the Resolve script and send the log or screenshots.
