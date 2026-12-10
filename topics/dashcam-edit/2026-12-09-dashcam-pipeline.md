@@ -60,3 +60,11 @@ Edit the dashcam footage in D:\MOVE using the best edits and transitions availab
   - About 10 drives (1, 7 and 8 Dec) have no phone data and still need names.
 - **Fixed bug:** `generate.sh` never read `routes.csv` (a process-substitution filename didn't match the awk FILENAME test). It now uses `work\routes_clean.csv`.
 - **Overlays:** a missing town now falls back to that end's local time.
+
+## Update 10 Dec: first card complete
+- Render finished at 00:35; all 43 clips match their expected frame counts. Starting the watcher found the card by itself and ran the pipeline: 38 overlays, 9 day timelines, done at 10:27.
+- **Card layout:** this card keeps the dashcam files in `D:\MOVE\` next to Android folders, so the card has also been used in a phone. Detection in `sd_watcher.ps1` and `run_pipeline.sh` now accepts the root or `\MOVE`.
+- **Sleep:** the laptop slept from 01:00 to 09:30 and stalled the run. `pipeline\keep_awake.ps1` (SetThreadExecutionState while `work\.lock` exists) now starts from `run_pipeline.sh`. Not checked with `powercfg /requests`, which needs admin.
+- **status.json:** it had invalid JSON (backslashes in the log path), so the SessionStart hook skipped it. Now written with `cygpath -m`; hook output tested.
+- **Verified:** every overlay's frame count equals its timeline `len`; `move_data.lua` loads in Resolve's Lua (9 days, 38 drives); all FCPXML parse as XML; the composited 5 Dec frame shows the title and lap label correctly.
+- **Still unverified:** the import inside Resolve. Waiting for the user to run the script.

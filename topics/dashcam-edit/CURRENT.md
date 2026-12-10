@@ -1,6 +1,6 @@
 # dashcam-edit: current state
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 
 MOVE dashcam SD-card pipeline: hyperlapse drives, route overlays and DaVinci Resolve day timelines.
 
@@ -15,7 +15,7 @@ MOVE dashcam SD-card pipeline: hyperlapse drives, route overlays and DaVinci Res
 - **Camera clock:** 6 h ahead of local time (`CLOCK_AHEAD_MIN=360`), measured against the Google Timeline export; sunsets agree.
 
 ## Open items
-- [ ] First card: the hyperlapse render was still running on 9 Dec, expected to finish around 01:30. After that, start the watcher (it runs generate and overlays), then verify.
+- [x] First card processed (10 Dec 10:27): 43 hyperlapse clips (15 GB), 38 route overlays (13 GB), 9 day timelines. All lengths and files verified.
 - [ ] User: run Workspace > Scripts > MOVE_Build_Project in Resolve, then check `scripts\last_build_log.txt`. The FCPXML import, CDL, TILT sign and alpha-mode settings have not yet been checked in Resolve.
 - [ ] User: name the drives the phone did not track (1, 7, 8 Dec and parts of 4 Dec) in `routes.csv`, and check the "likely" ones (see the note column). Other drives were pre-filled from Google Timeline.
 - [ ] Optional: back up the SD card's originals before the camera records over them.

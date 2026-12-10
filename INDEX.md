@@ -39,7 +39,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-12-01: [Site built from company profile PDF](topics/redcrest-website/2026-12-01-site-build.md). 7 pages in redcrest-site/, not deployed; domain and email are placeholders.
 
 ## dashcam-edit ([current](topics/dashcam-edit/CURRENT.md))
-- 2026-12-09: [Dashcam SD-card pipeline, Resolve builder, route overlays](topics/dashcam-edit/2026-12-09-dashcam-pipeline.md). First render running; Resolve steps unverified (free edition).
+- 2026-12-10: [Dashcam SD-card pipeline, Resolve builder, route overlays](topics/dashcam-edit/2026-12-09-dashcam-pipeline.md). First card fully processed and verified; Resolve import awaits the user.
 
 ## general ([current](topics/general/CURRENT.md))
 - (none)
