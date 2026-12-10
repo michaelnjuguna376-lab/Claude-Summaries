@@ -39,7 +39,7 @@ Newest first within each topic. Every topic's `CURRENT.md` holds its live state.
 - 2026-12-01: [Site built from company profile PDF](topics/redcrest-website/2026-12-01-site-build.md). 7 pages in redcrest-site/, not deployed; domain and email are placeholders.
 
 ## dashcam-edit ([current](topics/dashcam-edit/CURRENT.md))
-- 2026-12-10: [Resolve launcher fix and per-day music](topics/dashcam-edit/2026-12-10-resolve-launcher-music.md). Waiting for the user to re-run the Resolve script. Earlier: [pipeline build](topics/dashcam-edit/2026-12-09-dashcam-pipeline.md)
+- 2026-12-10: [Resolve launcher fix and per-day music](topics/dashcam-edit/2026-12-10-resolve-launcher-music.md). Resolve project built: titles, music and grades in. Earlier: [pipeline build](topics/dashcam-edit/2026-12-09-dashcam-pipeline.md)
 
 ## general ([current](topics/general/CURRENT.md))
 - (none)
