@@ -80,3 +80,14 @@ Commercial songs are fine for personal viewing. On YouTube, Instagram or TikTok 
 
 ## Resolve script menu
 Resolve's script menu doesn't provide `dofile`. So `pipeline\make_launcher.sh` builds one self-contained script with the drive data pasted in, and saves it to Resolve's Scripts\Utility folder. The pipeline runs it after every update. If the script fails, Workspace > Console shows the error.
+
+## Adding photos to a day
+`bash pipeline/photos.sh "<photo folder>" <name> [seconds per photo] [label]` renders the photos as framed cards on the right of the frame, in file-name order, with fades. The result is one transparent clip, `overlays\photos_<name>.mov`.
+
+To place it in Resolve:
+1. Import the clip into the media pool.
+2. Put the playhead at the time you want (for 1 min 30 s, type 01:01:30:00, because timelines start at 01:00:00:00).
+3. Select the clip and press **F12** (Place on Top). It goes on a new track above the titles.
+4. If it shows a black background, right-click the clip, choose Clip Attributes, and set Alpha mode to Straight.
+
+Example: the 40 photos from `Gallery\Pics Axe` on 04 Dec, 4 s each, are `overlays\photos_20261204.mov` (2:40, about 800 MB).
